@@ -1,0 +1,8 @@
+1,Random buttons found at the scene
+1,Knife found at crime scene
+1,Victim's blood-stained shirt
+2,footprints found
+3,Testimony of witness
+4,Fingerprint found on the stolen item
+4,Stolen money bag
+5,footprints

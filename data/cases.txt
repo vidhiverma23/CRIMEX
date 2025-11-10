@@ -1,0 +1,2 @@
+103|Murder|A female body found|Open|4
+104|Robbery|Bank Robbery at Central Bank|Closed|2,3

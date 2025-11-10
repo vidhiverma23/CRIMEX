@@ -1,0 +1,4 @@
+1|John Doe|30|Theft|High|101,102
+2|Jane Smith|25|Fraud|Medium|103
+3|Jane|23|Murder|High|101
+4|Meredith|30|Theft|Medium|104
